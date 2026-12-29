@@ -4,6 +4,8 @@ A secure and modern **Full-Stack Online Voting Application** built using **Node.
 
 ---
 
+![Voting App workflow](Work_Flow.png)
+
 ## 🚀 About This Project
 
 The **Voting App** is designed to digitize and simplify voting workflows with high security and real-time tracking. It enforces strict voting integrity by allowing each registered voter (identified by their unique ID Card) to vote **only once**. Administrators have elevated privileges to add, update, or remove candidates, while admins themselves are restricted from casting votes to maintain neutrality.
@@ -71,7 +73,7 @@ Voting_app/
     └── src/
         ├── main.jsx          # React app entry point
         ├── App.jsx           # Root React component
-        ├── api.js            # Axios/Fetch API requests wrapper
+        ├── api.js            # Fetch API requests wrapper
         ├── components/       # UI components (AdminPanel, AuthModal, CandidateCard, etc.)
         └── context/          # React Context (AuthContext)
 ```
@@ -151,14 +153,9 @@ Focused on Full-Stack Development, Node.js, React, and .NET Development.
 
 ---
 
-## 📄 License
-
-This project is open-source and available under the [MIT License](LICENSE).
-
----
-
-### ⭐ If you found this project helpful, consider giving it a star on GitHub!
-
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daim_Ali-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/daimx1214/)
+- Portfolio: https://daim-portfolio-wine.vercel.app
+- LinkedIn: https://www.linkedin.com/in/daimx1214
+- Fiverr: https://www.fiverr.com/daimx1214
+- Email: daimx1214@gmail.com
